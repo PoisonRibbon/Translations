@@ -123,12 +123,30 @@ h2 {
 }
 
 h3 {
-  color: var(--text-color);
-  border-bottom: dotted 3px;
-  font-family: "Balsamiq Sans", serif;
-  font-size: 20px;
+  color: #282430;
   text-align: center;
+  border-bottom: none; 
+  padding-bottom: none;
+  font-family: "Balsamiq Sans", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
 }
+
+
+h4 {
+  color: #282430;
+  text-align: center;
+  border-bottom: solid 2px; 
+  padding-bottom: 5px;
+  font-family: "Balsamiq Sans", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+
+
 
 hr {
   border: dotted 3px;
