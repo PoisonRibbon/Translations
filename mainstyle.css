@@ -123,14 +123,11 @@ h2 {
 }
 
 h3 {
-  color: #282430;
-  text-align: center;
-  border-bottom: none; 
-  padding-bottom: none;
+  color: var(--text-color);
+  border-bottom: dotted 3px;
   font-family: "Balsamiq Sans", serif;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 30px;
+  font-size: 20px;
+  text-align: center;
 }
 
 
@@ -138,13 +135,24 @@ h4 {
   color: #282430;
   text-align: center;
   border-bottom: solid 2px; 
-  padding-bottom: 5px;
+  padding-bottom: none;
   font-family: "Balsamiq Sans", serif;
   font-weight: 400;
   font-style: normal;
   font-size: 20px;
 }
 
+h5{
+color: #282430;
+  text-align: center;
+  border-bottom: none; 
+  padding-bottom: none;
+  font-family: "Balsamiq Sans", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+
+}
 
 
 
