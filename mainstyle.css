@@ -20,7 +20,6 @@ body{
     max-height: 100%;
     background-position: center;
     background-attachment: fixed;
-    background-size: cover;
     object-fit: contain;
     font-family: "Balsamiq Sans", serif;
    font-weight: 400;
