@@ -252,15 +252,13 @@ body {
   margin-bottom: 200px;
 }
 
-@media screen and (max-width: 767px) {
+@media (max-width: 768px) {
   body {
-    background-color: #eab8f8;
-    .hero{
-    background-image: url("./MainBgs/MobileBG.png");
-    background-repeat: no-repeat;
-    background-size: cover!important;
+    background-image: url(./MainBgs/MobileBG.png);
+    background-attachment: fixed;
+    background-position: center top;
   }
-  }
+}
 
 
   
