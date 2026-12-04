@@ -17,7 +17,7 @@
 body{
     margin:0;
     background-repeat: no-repeat;
-    max-height: 100%;
+    max-height: 100% auto;
     background-position: center center;
     background-attachment: fixed;
     object-fit: contain;
@@ -240,6 +240,7 @@ body {
 
 .page {
   background-color: var(--page-color);
+  background-size: 100% auto;
   width: 45%;
   height: auto;
   min-height: 100vh;
@@ -255,6 +256,7 @@ body {
 @media (max-width: 768px) {
   body {
     background-image: url(./MainBgs/MobileBG.png);
+    background-color: #eab8f8;
     background-attachment: fixed;
     background-position: center top;
   }
