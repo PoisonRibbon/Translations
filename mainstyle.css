@@ -27,6 +27,19 @@ body{
    font-style: normal;
 }
 
+body::after {
+  content: "";
+  display: block;
+  position: fixed;
+  width: calc(100vw - 120px);
+  height: 55vh;
+  bottom: 0;
+  right: 0;
+  opacity: 0.2;
+  z-index: -1;
+  background-image: url("./MainBgs/MainBG.png");
+}
+
 .padded-text{
   padding-left: 20px;
   padding-right: 20px;
