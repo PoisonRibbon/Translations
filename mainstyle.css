@@ -347,7 +347,7 @@ body {
   align-self: center;
 }
 
-@media screen and (max-width:767px){
+@media screen and (max-width:414px){
   .hero{
     background-image: url("./MainBgs/MobileBG.png");
     background-repeat: no-repeat;
