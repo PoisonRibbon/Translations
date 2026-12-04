@@ -17,10 +17,8 @@
 body{
     margin:0;
     background-repeat: no-repeat;
-    max-width: 100%;
     background-position: center;
-    background-attachment: fixed;
-    background-size: cover;
+    background-attachment: local;
     object-fit: contain;
     font-family: "Balsamiq Sans", serif;
    font-weight: 400;
