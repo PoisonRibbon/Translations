@@ -271,13 +271,6 @@ body {
     width: auto;
   }
 
-@media screen and (max-width: 600px) {
-  .chapter,
-  .series {
-    margin: 20vh 10px 50px 10px;
-    padding-left: 30px;
-    padding-top: 60px;
-  }
   
   table {
     padding: 10px;
