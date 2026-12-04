@@ -347,3 +347,9 @@ body {
   box-shadow: 0px 0px 30px #00000050 ;
   align-self: center;
 }
+
+@media screen and (max-width:767px){
+  --back-img: url("./MainBgs/MobileBG.png");
+  background-repeat: no-repeat;
+}
+    
