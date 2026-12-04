@@ -252,10 +252,9 @@ body {
   margin-bottom: 200px;
 }
 
-@media only screen and (max-width: 1000px) {
+@media only screen and (max-width: 767px) {
   body {
     background-color: #eab8f8;
-    width: auto;
   }
 
 
