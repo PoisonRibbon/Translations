@@ -357,11 +357,18 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 @media (max-width: 768px) {
   .hero {
     background-attachment: scroll;
     background-position: center top;
+  }
+}
+
+@supports (-webkit-overflow-scrolling:touch){
+  .hero-section{
+    background-attachment:scroll;
   }
 }
