@@ -326,12 +326,7 @@ body {
   }
 
 
-@media screen and (max-width: 767px) {
-  html {
-    background-attachment:scroll;
-    background-image: url("./MainBgs/MobileBG.png");
-  }
-}
+
 
 #chapters ul{
   grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -350,4 +345,10 @@ body {
   align-self: center;
 } 
 
+@media screen and (max-width: 767px) {
+  html {
+    background-attachment:scroll;
+    background-image: url("./MainBgs/MobileBG.png");
+  }
+}
 
