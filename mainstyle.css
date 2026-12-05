@@ -353,13 +353,10 @@ body {
   align-self: center;
 } 
 
-.hero{
-  background-image: url(./MainBgs/MobileBG.png);
-  background-attachment: fixed;
-}
 
 @media (max-width: 768px){
-  .hero{
-    background-attachment: fixed;
+  :root{
+    background-image: url("./MainBgs/MobileBG.png");
+    background-position: top center;
   }
 }
