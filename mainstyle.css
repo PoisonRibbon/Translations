@@ -324,6 +324,13 @@ body {
     padding: 20px;
     order: 2;
   }
+
+
+@media screen and (max-width: 767px) {
+  html {
+    background-attachment:scroll;
+    background-image: url("./MainBgs/MobileBG.png");
+  }
 }
 
 #chapters ul{
@@ -343,9 +350,4 @@ body {
   align-self: center;
 } 
 
-@media screen and (max-width: 767px) {
-  html {
-    background-attachment:scroll;
-    background-image: url("./MainBgs/MobileBG.png");
-  }
-}
+
