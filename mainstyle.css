@@ -351,24 +351,3 @@ body {
   align-self: center;
 } 
 
-.hero {
-  min-height: 60vh;
-  background-image: url("./MainBgs/MobileBG.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-@media (max-width: 768px) {
-  body {
-    background-image: url(./MainBgs/MobileBG.png);
-    background-attachment: fixed;
-    background-position: center top;
-  }
-}
-
-.container{
-  background-image:"./MainBgs/MainBG.png" ;
-  background-size: 100% auto;
-  background-repeat: no-repeat;
-}
