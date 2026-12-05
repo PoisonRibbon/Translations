@@ -373,38 +373,10 @@ body {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
-    background-size: cover
-  }
-}
-
-/* IPAD PORTRAIT*/
-@media only screen
-and (min-width: 768px)
-and (max-width: 1024px)
-and (orientation: portrait)
-and (hover:none)
-and (pointer: coarse) {
-  body{
-     background-image: url("./MainBgs/MobileBG.png");
-    background-attachment: scroll;
-    background-size: cover
-  }
-}
-
-/* IPAD LANDSCAPE*/
-@media only screen
-and (min-width: 1024px)
-and (max-width: 1366px)
-and (orientation: landscape)
-and (hover:none)
-and (pointer: coarse) {
-  body{
-     background-image: url("./MainBgs/MobileBG.png");
-    background-attachment: scroll;
-    background-size: cover
     
   }
 }
+
 
 @supports (-webkit-overflow-scrolling:touch){
   .hero{
