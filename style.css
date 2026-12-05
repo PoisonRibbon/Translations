@@ -18,6 +18,7 @@ body{
     margin:0;
     background-repeat: no-repeat;
     background-position: center;
+    background-attachment: fixed;
     background-size: cover;
     object-fit: contain;
     font-family: "Redaction 35", serif;
@@ -239,11 +240,11 @@ body {
   margin-bottom: 200px;
 }
 
-@media (max-width:768) {
-  html {
-    background-attachment:scroll;
+@media only screen and (max-width: 1000px) {
+  body {
+    background-color: #eab8f8;
+    width: auto;
   }
-}
   
   table {
     padding: 10px;
