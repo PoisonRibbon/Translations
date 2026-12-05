@@ -353,23 +353,10 @@ body {
   align-self: center;
 } 
 
-.hero {
-  min-height: 60vh;
-  background-image: url("./MainBgs/MobileBG.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
 
-@media only screen and (max-width: 768px) {
-  .hero {
-    background-attachment: fixed;
-    background-position: center top;
-  }
-}
 
-@media only screen and (max-width: 768px) {
+
+@media only screen and (max-width: 1000px) {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
@@ -379,7 +366,7 @@ body {
 
 
 @supports (-webkit-overflow-scrolling:touch){
-  .hero{
+  body{
     background-attachment:scroll;
   }
 }
