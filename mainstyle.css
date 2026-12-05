@@ -19,7 +19,6 @@ html{
 body{
     margin:0;
     background-repeat: no-repeat;
-    background-size: 100% auto;
     background-position: center center;
     background-attachment: fixed;
     object-fit: contain;
@@ -161,8 +160,7 @@ hr {
   border: dotted 3px;
 }
 
-/* This is a table I designed to use
-for any of my wiki-related needs. */
+/* table */
 
 table {
   padding: 10px;
@@ -243,7 +241,6 @@ body {
 
 .page {
   background-color: var(--page-color);
-  background-size: 100% auto;
   width: 45%;
   min-height: 100vh;
   box-shadow: var(--shadow);
@@ -255,11 +252,7 @@ body {
   margin-bottom: 200px;
 }
 
-@media screen and (max-width: 767px) {
-  html {
-    background-attachment:scroll;
-  }
-}
+
 
 
   
@@ -350,3 +343,9 @@ body {
   align-self: center;
 } 
 
+@media screen and (max-width: 767px) {
+  html {
+    background-attachment:scroll;
+    background-image: url("./MainBgs/MobileBG.png");
+  }
+}
