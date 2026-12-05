@@ -372,3 +372,10 @@ body {
     background-attachment:scroll;
   }
 }
+
+
+@supports (-webkit-overflow-scrolling:touch){
+  .hero{
+    background-attachment:scroll;
+  }
+}
