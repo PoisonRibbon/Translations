@@ -256,15 +256,10 @@ body {
 }
 
 @media screen and (max-width: 767px) {
-  body {
-    background-color: #eab8f8;
-    .hero{
-    background-image: url("./MainBgs/MobileBG.png");
-    background-repeat: no-repeat;
-    background-size: 100% auto;
-    background-attachment: fixed;
+  html {
+    background-attachment:scroll;
   }
-  }
+}
 
 
   
@@ -354,17 +349,4 @@ body {
   box-shadow: 0px 0px 30px #00000050 ;
   align-self: center;
 } 
-
-body::before{
-  content: url(./MainBgs/MainBG.png);
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100lvh;
-  background-image: url(./MainBgs/MainBG.png);
-  background-size: cover;
-  background-position: center;
-  z-index: -1;
-}
 
