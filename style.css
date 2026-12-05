@@ -328,7 +328,18 @@ body {
   align-items: center;
 }
 
-@media only screen and (max-width: 1000px) {
+@media only screen and (max-width: 767px) {
+  body{
+     background-image: url("./MainBgs/MobileBG.png");
+    background-attachment: scroll;
+    
+  }
+}
+
+@media only screen 
+and (min-width: 768px)
+and (max-width: 1366px)
+and (pointer: coarse) {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
