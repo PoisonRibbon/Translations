@@ -355,4 +355,16 @@ body {
   align-self: center;
 } 
 
+body::before{
+  content: url(./MainBgs/MainBG.png);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100lvh;
+  background-image: url(./MainBgs/MainBG.png);
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
 
