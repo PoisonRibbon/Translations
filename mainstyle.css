@@ -373,7 +373,7 @@ body {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
-    height: 100svh;
+    background-size: cover
   }
 }
 
@@ -387,7 +387,7 @@ and (pointer: coarse) {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
-    height: 100svh;
+    background-size: cover
   }
 }
 
@@ -401,7 +401,8 @@ and (pointer: coarse) {
   body{
      background-image: url("./MainBgs/MobileBG.png");
     background-attachment: scroll;
-    height: 100svh;
+    background-size: cover
+    
   }
 }
 
