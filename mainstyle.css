@@ -211,7 +211,7 @@ body {
 
 
 .button {
-  display: inline-block;
+  display: grid;
   align-items: center;
   background-color: var(--button-color);
   box-shadow: var(--shadow2);
@@ -231,7 +231,7 @@ body {
 }
 
 .button a {
-  display: inline-block;
+  display: grid;
   width: auto;
   height: auto;
   padding: 10px;
@@ -317,7 +317,7 @@ body {
   }
   
   .button a {
-    display: inline-block;
+    display: grid;
     width: auto;
     height: auto;
     padding: 10px;
