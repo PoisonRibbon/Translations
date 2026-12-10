@@ -231,7 +231,7 @@ body {
 }
 
 .button a {
-  display: block;
+  display: inline-block;
   width: auto;
   height: auto;
   padding: 10px;
@@ -317,7 +317,7 @@ body {
   }
   
   .button a {
-    display: block;
+    display: inline-block;
     width: auto;
     height: auto;
     padding: 10px;
